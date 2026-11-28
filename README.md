@@ -2,9 +2,9 @@
 
 Seth Douglas and Nidhal Mghirbi, October 2026.
 
-This repository holds the paper, its LaTeX source and the finite checks that accompany it. It is version 1.1.0
-(doi:10.5281/zenodo.23204398) of the Zenodo record doi:10.5281/zenodo.23199340; that concept DOI always resolves to the
-latest version. Version 1.0.0 is doi:10.5281/zenodo.23199341.
+This repository holds the paper, its LaTeX source and the finite checks that accompany it. It is version 1.1.1 of
+the Zenodo record doi:10.5281/zenodo.23199340; that concept DOI always resolves to the latest version. Version 1.0.0 is
+doi:10.5281/zenodo.23199341 and version 1.1.0 is doi:10.5281/zenodo.23204398.
 
 A device that applies a quantum channel over and over must release each output before the next input arrives.
 How much memory does it need? Suppose every fresh qubit the device receives is maximally mixed. Companion work
@@ -60,6 +60,17 @@ They check finite instances, exact certificates and constants; they support but 
 - Section 6: sparse testing cannot see the critical window.
 - New check `verify/check_strong_converse.py`. Theorems 1–6, appendices A–F and all equation numbers keep their
   version 1.0.0 numbering.
+
+## Changes in version 1.1.1
+
+- Section 9, "Undecidability at fixed size": version 1.1.0 said that the constant-size undecidability of correlation
+  membership of Fu, Miller and Slofstra comes without a gap or a guarantee of membership in the commuting-operator set,
+  "so it does not yield factorizable channels of fixed dimension". That negative was not established, and no gap is
+  needed: by Theorem 7 any positive distance from the closure forces linear memory at every fixed error. The paragraph
+  now cites their Theorems 1.1 and 7.2, names what is missing (in their reduction the instances on one side contain no
+  commuting-operator correlation, so the Schur builder of Appendix A does not apply to them, and the flat completion
+  may change the dimension) and says that we do not know how to obtain factorizable channels of fixed dimension from
+  them. No theorem, proof or equation number changes.
 
 ## Companion papers
 
