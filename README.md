@@ -2,8 +2,8 @@
 
 Seth Douglas and Nidhal Mghirbi, October 2026.
 
-This repository holds the paper, its LaTeX source and the finite checks that accompany it. It is version 1.1.1 of
-the Zenodo record doi:10.5281/zenodo.23199340; that concept DOI always resolves to the latest version. Version 1.0.0 is
+This repository holds the paper, its LaTeX source and the finite checks that accompany it. It is version 1.1.1
+(doi:10.5281/zenodo.24638115) of the Zenodo record doi:10.5281/zenodo.23199340; that concept DOI always resolves to the latest version. Version 1.0.0 is
 doi:10.5281/zenodo.23199341 and version 1.1.0 is doi:10.5281/zenodo.23204398.
 
 A device that applies a quantum channel over and over must release each output before the next input arrives.
